@@ -1,5 +1,4 @@
 # SafeWell – Women's Safety & Healthcare App
-link - a1d2bdde.safewell-7fl.pages.dev
 
 ## Project Overview
 - **Name**: SafeWell
@@ -10,7 +9,7 @@ link - a1d2bdde.safewell-7fl.pages.dev
 ---
 
 ## 🌐 Live URL
-- **Local Dev**: http://localhost:3000
+- **Link**: a1d2bdde.safewell-7fl.pages.dev
 - **Demo Login**: `demo@safewell.app` / `demo1234`
 
 ---
